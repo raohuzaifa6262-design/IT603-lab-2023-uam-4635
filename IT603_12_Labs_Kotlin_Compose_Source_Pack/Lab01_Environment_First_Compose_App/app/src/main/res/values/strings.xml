@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kissan Mausam</string>
+    <string name="lab_badge">IT-603 • Lab 01</string>
+    <string name="title_kissan">Kissan Mausam</string>
+    <string name="subtitle_kissan">Smart Crop Advisory • South Punjab</string>
+    <string name="tip_label">Today\'s Crop Tip</string>
+    <string name="wheat_tip">Irrigate wheat at crown-root initiation (20–25 days after sowing).</string>
+    <string name="env_title">Environment Snapshot</string>
+    <string name="env_details">Package: pk.edu.mnsuam.it603lab.lab01\nCompose BOM: 2024.12.01 • Material 3\nCompile SDK: 36 • Min SDK: 24 • Target SDK: 35</string>
+    <string name="project_structure">Project Structure: AndroidManifest.xml • build.gradle.kts • res/ • MainActivity.kt</string>
+</resources>

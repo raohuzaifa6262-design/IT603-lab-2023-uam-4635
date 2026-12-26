@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <!-- Sun & wheat field emblem for Kissan Mausam -->
+    <path android:fillColor="#E8F5E9" android:pathData="M48,4 A44,44 0 1,1 47.9,4 Z" />
+    <path android:fillColor="#FBC02D" android:pathData="M62,24 A10,10 0 1,1 61.9,24 Z" />
+    <path android:fillColor="#2E7D32" android:pathData="M48,24 C42,32 42,46 48,54 C54,46 54,32 48,24 Z" />
+    <path android:fillColor="#43A047" android:pathData="M48,38 C36,36 28,44 26,54 C36,56 44,50 48,38 Z" />
+    <path android:fillColor="#43A047" android:pathData="M48,38 C60,36 68,44 70,54 C60,56 52,50 48,38 Z" />
+    <path android:fillColor="#1B5E20" android:pathData="M46,52 L50,52 L50,74 L46,74 Z" />
+    <path android:fillColor="#66BB6A" android:pathData="M18,74 Q48,62 78,74 L78,78 L18,78 Z" />
+</vector>

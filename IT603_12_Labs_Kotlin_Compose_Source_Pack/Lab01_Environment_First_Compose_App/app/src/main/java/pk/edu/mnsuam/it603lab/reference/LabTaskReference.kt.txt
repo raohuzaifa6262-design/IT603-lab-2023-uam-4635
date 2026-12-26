@@ -1,0 +1,8 @@
+@Composable
+fun LabScreen() {
+    Column(Modifier.fillMaxSize().padding(24.dp), verticalArrangement = Arrangement.Center) {
+        Text("Kissan Mausam", style = MaterialTheme.typography.headlineMedium)
+        Spacer(Modifier.height(12.dp))
+        Text("Crop tip: Irrigate wheat at crown-root initiation (20–25 days after sowing).")
+    }
+}

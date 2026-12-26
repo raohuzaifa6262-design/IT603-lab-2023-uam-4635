@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">کسان موسم</string>
+    <string name="lab_badge">IT-603 • لیب 01</string>
+    <string name="title_kissan">کسان موسم</string>
+    <string name="subtitle_kissan">سمارٹ زرعی مشورہ • جنوبی پنجاب</string>
+    <string name="tip_label">آج کا زرعی مشورہ</string>
+    <string name="wheat_tip">گندم کو تاج کی جڑ نکلنے کے مرحلے (بوائی کے 20–25 دن بعد) پر آبپاشی کریں۔</string>
+    <string name="env_title">ماحول کی تفصیلات</string>
+    <string name="env_details">پیکیج: pk.edu.mnsuam.it603lab.lab01\nCompose BOM: 2024.12.01 • Material 3\nCompile SDK: 36 • Min SDK: 24 • Target SDK: 35</string>
+    <string name="project_structure">پروجیکٹ ڈھانچہ: AndroidManifest.xml • build.gradle.kts • res/ • MainActivity.kt</string>
+</resources>
