@@ -1,0 +1,5 @@
+// After Firebase setup and sign-in:
+Firebase.firestore.collection("users")
+    .document(uid).collection("visits")
+    .add(mapOf("fieldName" to "Demo field", "pestScore" to 2))
+// Security rules must restrict reads/writes to request.auth.uid == uid.
