@@ -1,0 +1,11 @@
+class SyncWorker(ctx: Context, params: WorkerParameters) :
+    CoroutineWorker(ctx, params) {
+    override suspend fun doWork(): Result = try {
+        // repository.uploadUnsynced()
+        Result.success()
+    } catch (e: IOException) {
+        Result.retry()
+    }
+}
+// Schedule PeriodicWorkRequestBuilder<SyncWorker>(6, TimeUnit.HOURS)
+// with NetworkType.CONNECTED and requiresBatteryNotLow = true.
