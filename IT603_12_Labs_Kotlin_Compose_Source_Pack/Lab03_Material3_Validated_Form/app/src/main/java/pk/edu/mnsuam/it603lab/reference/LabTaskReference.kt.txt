@@ -1,0 +1,6 @@
+fun validCnic(value: String) = Regex("^\\d{13}$").matches(value)
+fun validPhone(value: String) = Regex("^03\\d{9}$").matches(value)
+fun validLandSize(value: String) = value.toDoubleOrNull()?.let { it > 0 } == true
+
+// Use OutlinedTextField(isError = !validCnic(cnic)) and supportingText
+// Keep the submit button disabled until all required fields are valid.
