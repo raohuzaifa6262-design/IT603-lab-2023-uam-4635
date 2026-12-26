@@ -1,0 +1,35 @@
+name: IT-603 Android CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify-labs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Set up Gradle 9.3.1
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.3.1'
+
+      - name: Run Lab 12 unit tests and debug build
+        working-directory: IT603_12_Labs_Kotlin_Compose_Source_Pack/Lab12_Testing_Release_Evolution
+        run: gradle testDebugUnitTest assembleDebug --no-daemon
+
+      - name: Set up Python & syntax-check Lab 07 FastAPI backend
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m py_compile IT603_12_Labs_Kotlin_Compose_Source_Pack/Lab07_Retrofit_FastAPI_REST/backend/main.py
