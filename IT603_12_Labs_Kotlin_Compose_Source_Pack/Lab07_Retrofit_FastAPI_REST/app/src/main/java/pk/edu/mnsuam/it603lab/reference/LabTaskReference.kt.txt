@@ -1,0 +1,9 @@
+// Retrofit interface example (reference/ApiService.kt)
+interface CropApi {
+    @GET("crops")
+    suspend fun getCrops(): List<CropDto>
+}
+// FastAPI example (reference/main.py):
+// app = FastAPI()
+// @app.get("/crops")
+// def crops(): return [{"id": 1, "name": "Cotton"}]
