@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IT603 Lab 05</string>
+    <string name="lab_badge">IT-603 • Lab 05</string>
+    <string name="screen_title">Crops, Media &amp; Urdu RTL</string>
+    <string name="btn_lang">اردو (RTL)</string>
+    <string name="btn_dark">Dark Theme</string>
+    <string name="btn_light">Light Theme</string>
+    <string name="audio_title">Wheat Irrigation Audio Advisory</string>
+    <string name="btn_play">Play Advisory</string>
+    <string name="btn_stop">Stop</string>
+    <string name="audio_idle">Ready (onDispose releases player)</string>
+    <string name="audio_playing">Playing wheat advisory cue…</string>
+    <string name="crop_wheat">Wheat</string>
+    <string name="crop_wheat_desc">Irrigate at crown-root initiation (20–25 days).</string>
+    <string name="crop_cotton">Cotton</string>
+    <string name="crop_cotton_desc">Scout weekly for whitefly &amp; bollworm.</string>
+    <string name="crop_rice">Rice</string>
+    <string name="crop_rice_desc">Keep 2–3 cm standing water depth.</string>
+    <string name="crop_maize">Maize</string>
+    <string name="crop_maize_desc">Apply nitrogen split at knee-height stage.</string>
+    <string name="crop_mango">Mango</string>
+    <string name="crop_mango_desc">Prune dry branches after harvest.</string>
+</resources>

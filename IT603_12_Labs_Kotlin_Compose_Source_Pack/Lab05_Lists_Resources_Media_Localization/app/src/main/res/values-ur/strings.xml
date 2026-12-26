@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IT603 لیب 05</string>
+    <string name="lab_badge">IT-603 • لیب 05</string>
+    <string name="screen_title">فصلیں، میڈیا اور اردو (RTL)</string>
+    <string name="btn_lang">English (LTR)</string>
+    <string name="btn_dark">ڈارک تھیم</string>
+    <string name="btn_light">لائٹ تھیم</string>
+    <string name="audio_title">گندم کی آبپاشی کا آڈیو مشورہ</string>
+    <string name="btn_play">مشورہ چلائیں</string>
+    <string name="btn_stop">روکیں</string>
+    <string name="audio_idle">تیار (onDispose پلیئر کو بند کرتا ہے)</string>
+    <string name="audio_playing">گندم کا آڈیو مشورہ چل رہا ہے…</string>
+    <string name="crop_wheat">گندم</string>
+    <string name="crop_wheat_desc">بوائی کے 20–25 دن بعد آبپاشی کریں۔</string>
+    <string name="crop_cotton">کپاس</string>
+    <string name="crop_cotton_desc">سفید مکھی اور گلابی سنڈی کی ہفتہ وار نگرانی کریں۔</string>
+    <string name="crop_rice">چاول</string>
+    <string name="crop_rice_desc">کھیت میں 2–3 سینٹی میٹر پانی برقرار رکھیں۔</string>
+    <string name="crop_maize">مکئی</string>
+    <string name="crop_maize_desc">گھٹنے کے قد پر نائٹروجن کی دوسری قسط دیں۔</string>
+    <string name="crop_mango">آم</string>
+    <string name="crop_mango_desc">برداشت کے بعد خشک شاخوں کی کانٹ چھانٹ کریں۔</string>
+</resources>

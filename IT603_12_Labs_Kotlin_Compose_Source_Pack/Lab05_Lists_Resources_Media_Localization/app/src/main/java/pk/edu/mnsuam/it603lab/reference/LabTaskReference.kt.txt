@@ -1,0 +1,6 @@
+LazyColumn(contentPadding = PaddingValues(12.dp)) {
+    items(crops, key = { it.id }) { crop ->
+        ListItem(headlineContent = { Text(crop.name) })
+    }
+}
+// Use start/end rather than left/right so layouts mirror for Urdu RTL.
