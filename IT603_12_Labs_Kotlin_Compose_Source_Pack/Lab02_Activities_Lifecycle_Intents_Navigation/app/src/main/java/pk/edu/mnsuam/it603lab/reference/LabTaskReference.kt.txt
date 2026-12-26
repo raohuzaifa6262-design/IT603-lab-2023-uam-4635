@@ -1,0 +1,9 @@
+// Add to MainActivity and observe Logcat while rotating/backgrounding.
+override fun onStart() { super.onStart(); android.util.Log.d("LifeCycle", "onStart") }
+override fun onResume() { super.onResume(); android.util.Log.d("LifeCycle", "onResume") }
+override fun onPause() { super.onPause(); android.util.Log.d("LifeCycle", "onPause") }
+override fun onStop() { super.onStop(); android.util.Log.d("LifeCycle", "onStop") }
+
+// Dial action (requires no call permission; user confirms in dialler)
+val intent = Intent(Intent.ACTION_DIAL, Uri.parse("tel:080017000"))
+context.startActivity(intent)
