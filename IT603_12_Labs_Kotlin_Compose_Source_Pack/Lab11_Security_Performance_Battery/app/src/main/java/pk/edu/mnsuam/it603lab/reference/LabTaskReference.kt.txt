@@ -1,0 +1,6 @@
+// res/xml/network_security_config.xml
+// <network-security-config>
+//   <base-config cleartextTrafficPermitted="false" />
+// </network-security-config>
+// Use Android Keystore to protect encryption keys; avoid storing raw tokens
+// in plain SharedPreferences. Compare cold start, jank and APK size before/after.
