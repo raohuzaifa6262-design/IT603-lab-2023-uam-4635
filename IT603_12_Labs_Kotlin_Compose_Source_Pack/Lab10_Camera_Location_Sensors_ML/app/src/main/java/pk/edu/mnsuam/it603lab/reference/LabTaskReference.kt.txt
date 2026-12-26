@@ -1,0 +1,5 @@
+// Request CAMERA and ACCESS_FINE_LOCATION using Activity Result API.
+// CameraX: bind Preview + ImageCapture to the lifecycle.
+// Location: FusedLocationProviderClient.getCurrentLocation(...)
+// ML Kit: ImageLabeling.getClient(...).process(InputImage.fromFilePath(...))
+// Store only the location data needed for the field visit.
