@@ -1,0 +1,11 @@
+@Entity
+data class FieldEntity(@PrimaryKey(autoGenerate = true) val id: Long = 0,
+                       val farmerId: Long, val name: String)
+
+@Entity(indices = [Index("fieldId")])
+data class VisitEntity(@PrimaryKey(autoGenerate = true) val id: Long = 0,
+                       val fieldId: Long, val date: Long,
+                       val pestScore: Int, val notes: String,
+                       val synced: Boolean = false)
+// DAO example: @Query("SELECT * FROM VisitEntity WHERE fieldId=:id ORDER BY date DESC")
+// fun visitsForField(id: Long): Flow<List<VisitEntity>>
