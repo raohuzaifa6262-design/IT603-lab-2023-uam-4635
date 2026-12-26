@@ -2,6 +2,8 @@
 
 **Institution:** MNS University of Agriculture, Multan — Department of AI & Data Science (Faculty of Computing)  
 **Program:** BS Data Science · Semester VII · Session 2023  
+**Roll No:** `2023-uam-4635`  
+**Repository:** https://github.com/raohuzaifa6262-design/IT603-lab-2023-uam-4635  
 **Manual:** IT-603 Laboratory Manual, Version 2.0 (October 2026)
 
 ## Environment & Versions
@@ -27,7 +29,7 @@
 | **Lab 09** | Coroutines, Threads & WorkManager | Background sync (`SyncWorker`, 6h periodic, network + battery constraints), notification permission, and `Dispatchers.IO` demo developed with AndroidX `WorkManager` and `NotificationCompat`. | [Lab 09](screenshots/Lab09_Coroutines_WorkManager.png) |
 | **Lab 10** | Sensors, Camera, Location & On-device ML | Live ambient light sensor (`TYPE_LIGHT`), real camera photo capture (`TakePicture` + `FileProvider`), GPS lat/lng (`LocationManager`), and on-device greenness check. | [Lab 10](screenshots/Lab10_Camera_Location_Sensors_ML.png) |
 | **Lab 11** | Security, Performance & Battery | Live AES-256-GCM encryption/decryption, cleartext-disabled config, `allowBackup="false"`, and MASVS checklist developed with `AndroidKeyStore`, `Cipher`, and `network_security_config.xml`. | [Lab 11](screenshots/Lab11_Security_Performance_Battery.png) |
-| **Lab 12** | Testing, CI & Release Management | Validation form, JUnit unit tests (3/3 passing), Compose UI test, and GitHub Actions workflow developed with JUnit 4, `createComposeRule()`, and GitHub Actions YAML. | [Lab 12](screenshots/Lab12_Testing_Release_Evolution.png) |
+| **Lab 12** | Testing, CI & Release Management | Validation form, JUnit unit tests (**3/3 passing**), Compose UI tests (**2/2 passing on Redmi Note 9S in 4.975s**), and GitHub Actions workflow developed with JUnit 4, `createAndroidComposeRule<MainActivity>()`, and GitHub Actions YAML. | [Lab 12](screenshots/Lab12_Testing_Release_Evolution.png) |
 
 ## How to Run Any Lab
 1. Open **one** lab folder inside `IT603_12_Labs_Kotlin_Compose_Source_Pack/LabNN_...` in **Android Studio**.
