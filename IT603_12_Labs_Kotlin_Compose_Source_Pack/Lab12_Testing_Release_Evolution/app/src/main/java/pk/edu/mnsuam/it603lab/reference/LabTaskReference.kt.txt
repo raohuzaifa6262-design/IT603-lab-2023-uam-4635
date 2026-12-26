@@ -1,0 +1,7 @@
+// Compose UI test example:
+@get:Rule val composeRule = createComposeRule()
+@Test fun greetingIsVisible() {
+    composeRule.setContent { Text("Kissan Mausam") }
+    composeRule.onNodeWithText("Kissan Mausam").assertIsDisplayed()
+}
+// Add ViewModel/repository tests and test rotation, Urdu, dark theme and offline mode.
